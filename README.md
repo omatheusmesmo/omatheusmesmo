@@ -129,6 +129,9 @@ If you are building with Quarkus, contributing to the ecosystem, or looking for 
 
 <!-- BLOG-POST-LIST:START -->
 
+- **[How to configure IBM Bob's permissions, step by step](https://blog.omatheusmesmo.dev/en/posts/ibm-bob-how-to-configure-permissions/)**  
+  Step by step guide to configuring IBM Bob approvals in settings.json: allowed_permissions, approvedCommands, deniedCommands and the longer-prefix rule, permissionOptions, custom modes with fileRegex, a test routine, and the pitfalls found in Bob Shell 2.1.0.
+
 - **[Oracle Cloud on localhost with floci-oci](https://blog.omatheusmesmo.dev/en/posts/floci-oci-oracle-cloud-localhost/)**  
   Hands-on guide to floci-oci 0.7.0, the free open source Oracle Cloud Infrastructure emulator. Build a Quarkus expense receipts service on OCI Database with PostgreSQL (password from a Vault secret, TLS verify-full), Object Storage pre-authenticated uploads, Queue with a dead-letter queue and KMS envelope encryption. Test it with Testcontainers, drive it from the unmodified OCI CLI and provision it with Terraform and OpenTofu, with a zero drift plan.
 
@@ -141,12 +144,10 @@ If you are building with Quarkus, contributing to the ecosystem, or looking for 
 - **[Inside the Quarkus reactive core, part 3: a Uni is a recipe, not a result](https://blog.omatheusmesmo.dev/en/posts/mutiny-uni-recipe-not-result/)**  
   Mutiny explained through tests: a Uni is a lazy recipe, the invoke that silently drops a Uni, retry as resubscription, why Mutiny does not schedule anything except with emitOn and runSubscriptionOn, why combine does not parallelize, failures as terminal events, demand and back-pressure, and the two TimeoutExceptions that look alike.
 
-- **[Inside the Quarkus reactive core, part 2: who runs your code](https://blog.omatheusmesmo.dev/en/posts/quarkus-who-runs-your-code/)**  
-  How Quarkus REST, Reactive Messaging and the Scheduler choose between the event loop, a worker and a virtual thread: the signature rule decided at build time, the annotations that override it, the @Transactional rule the code dropped, @RunOnVirtualThread on a Uni, which thread runs your filters and where a ThreadLocal stops working.
-
 <details>
-<summary>📂 <b>View all posts (45 more)</b></summary>
+<summary>📂 <b>View all posts (46 more)</b></summary>
 
+- [Inside the Quarkus reactive core, part 2: who runs your code](https://blog.omatheusmesmo.dev/en/posts/quarkus-who-runs-your-code/)
 - [Inside the Quarkus reactive core, part 1: the event loop from the ground up](https://blog.omatheusmesmo.dev/en/posts/quarkus-event-loop-from-the-ground-up/)
 - [Inside ArC, part 3: the beans nobody wrote](https://blog.omatheusmesmo.dev/en/posts/quarkus-arc-synthetic-beans-extensions/)
 - [Inside ArC, part 2: proxies, interceptors and the bean that vanished](https://blog.omatheusmesmo.dev/en/posts/quarkus-arc-client-proxy-interceptors-unused-beans/)
