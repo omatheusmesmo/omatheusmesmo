@@ -129,6 +129,9 @@ If you are building with Quarkus, contributing to the ecosystem, or looking for 
 
 <!-- BLOG-POST-LIST:START -->
 
+- **[Quarkus 4: what changes without breaking the build](https://blog.omatheusmesmo.dev/en/posts/quarkus-4-changes-that-still-compile/)**  
+  A Quarkus 4 migration guide organized by symptom: how to use quarkus update and what to review in the diff, Jackson 3 behavior changes, the new OpenTelemetry sampling and protocol defaults, the new minimum database versions for Hibernate and the settings that bring back the previous behavior, all compared between Quarkus 3.40.2 and 4.0.1.
+
 - **[How to configure IBM Bob's permissions, step by step](https://blog.omatheusmesmo.dev/en/posts/ibm-bob-how-to-configure-permissions/)**  
   Step by step guide to configuring IBM Bob approvals in settings.json: allowed_permissions, approvedCommands, deniedCommands and the longer-prefix rule, permissionOptions, custom modes with fileRegex, a test routine, and the pitfalls found in Bob Shell 2.1.0.
 
@@ -141,12 +144,10 @@ If you are building with Quarkus, contributing to the ecosystem, or looking for 
 - **[Inside the Quarkus reactive core, part 4: reactive or virtual threads in Quarkus 4](https://blog.omatheusmesmo.dev/en/posts/quarkus-4-reactive-or-virtual-threads/)**  
   Reactive or virtual threads in Quarkus 4: why event loops are not carriers, what Java 21, Jackson 3, Vert.x 5 and Netty 4.2 change, Little's law applied to the Quarkus default pools, an open-model benchmark of the three models on Quarkus 4.0.0.Beta1 and 3.40.1, why reactive and virtual threads collapse past the REST Client connection pool while workers hold, a pinning audit per integration and a decision table.
 
-- **[Inside the Quarkus reactive core, part 3: a Uni is a recipe, not a result](https://blog.omatheusmesmo.dev/en/posts/mutiny-uni-recipe-not-result/)**  
-  Mutiny explained through tests: a Uni is a lazy recipe, the invoke that silently drops a Uni, retry as resubscription, why Mutiny does not schedule anything except with emitOn and runSubscriptionOn, why combine does not parallelize, failures as terminal events, demand and back-pressure, and the two TimeoutExceptions that look alike.
-
 <details>
-<summary>📂 <b>View all posts (46 more)</b></summary>
+<summary>📂 <b>View all posts (47 more)</b></summary>
 
+- [Inside the Quarkus reactive core, part 3: a Uni is a recipe, not a result](https://blog.omatheusmesmo.dev/en/posts/mutiny-uni-recipe-not-result/)
 - [Inside the Quarkus reactive core, part 2: who runs your code](https://blog.omatheusmesmo.dev/en/posts/quarkus-who-runs-your-code/)
 - [Inside the Quarkus reactive core, part 1: the event loop from the ground up](https://blog.omatheusmesmo.dev/en/posts/quarkus-event-loop-from-the-ground-up/)
 - [Inside ArC, part 3: the beans nobody wrote](https://blog.omatheusmesmo.dev/en/posts/quarkus-arc-synthetic-beans-extensions/)
