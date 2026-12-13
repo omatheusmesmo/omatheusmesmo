@@ -129,6 +129,9 @@ If you are building with Quarkus, contributing to the ecosystem, or looking for 
 
 <!-- BLOG-POST-LIST:START -->
 
+- **[Java Application Analysis in Practice: What to Measure, How to Investigate, and Where Agents Fit](https://blog.omatheusmesmo.dev/en/posts/java-application-analysis-with-and-without-agents/)**  
+  Practical guide to Java application performance analysis and diagnostics: open-model load, real TTFR and RSS, startup and runtime flamegraphs, Quarkus JFR, Native Memory Tracking, pidstat, JMH, agent-assisted analysis via Jafar MCP and jvm-heap-dump-mcp, plus production tools.
+
 - **[Quarkus 4: what changes without breaking the build](https://blog.omatheusmesmo.dev/en/posts/quarkus-4-changes-that-still-compile/)**  
   A Quarkus 4 migration guide organized by symptom: how to use quarkus update and what to review in the diff, Jackson 3 behavior changes, the new OpenTelemetry sampling and protocol defaults, the new minimum database versions for Hibernate and the settings that bring back the previous behavior, all compared between Quarkus 3.40.2 and 4.0.1.
 
@@ -141,12 +144,10 @@ If you are building with Quarkus, contributing to the ecosystem, or looking for 
 - **[IBM Bob and the bet on repeatable modernization](https://blog.omatheusmesmo.dev/en/posts/ibm-bob-code-agent-modernization/)**  
   IBM Bob in 2026: the V2 architecture, the Agent, Plan and Ask modes, model routing, the Premium Packages for Java, IBM i and IBM Z, Bobcoin pricing, how it compares with Claude Code and Codex, and how to adopt the agent in a team with permissions and cost control.
 
-- **[Inside the Quarkus reactive core, part 4: reactive or virtual threads in Quarkus 4](https://blog.omatheusmesmo.dev/en/posts/quarkus-4-reactive-or-virtual-threads/)**  
-  Reactive or virtual threads in Quarkus 4: why event loops are not carriers, what Java 21, Jackson 3, Vert.x 5 and Netty 4.2 change, Little's law applied to the Quarkus default pools, an open-model benchmark of the three models on Quarkus 4.0.0.Beta1 and 3.40.1, why reactive and virtual threads collapse past the REST Client connection pool while workers hold, a pinning audit per integration and a decision table.
-
 <details>
-<summary>📂 <b>View all posts (47 more)</b></summary>
+<summary>📂 <b>View all posts (48 more)</b></summary>
 
+- [Inside the Quarkus reactive core, part 4: reactive or virtual threads in Quarkus 4](https://blog.omatheusmesmo.dev/en/posts/quarkus-4-reactive-or-virtual-threads/)
 - [Inside the Quarkus reactive core, part 3: a Uni is a recipe, not a result](https://blog.omatheusmesmo.dev/en/posts/mutiny-uni-recipe-not-result/)
 - [Inside the Quarkus reactive core, part 2: who runs your code](https://blog.omatheusmesmo.dev/en/posts/quarkus-who-runs-your-code/)
 - [Inside the Quarkus reactive core, part 1: the event loop from the ground up](https://blog.omatheusmesmo.dev/en/posts/quarkus-event-loop-from-the-ground-up/)
