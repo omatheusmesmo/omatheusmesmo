@@ -10,7 +10,7 @@
 [`--linkedin`](https://www.linkedin.com/in/omatheusmesmo) &nbsp;
 [`--email`](mailto:hi@omatheusmesmo.dev)
 
-I help Java developers learn the Quarkus Way: build-time wiring, fast startup and a small memory footprint. By day I build cloud-native services with Quarkus and AWS at Act | BMW. The rest of my time goes to the Quarkus ecosystem, where I review, triage and ship code. Before code, I taught music for seven years.
+I help Java developers learn the Quarkus Way: build-time wiring, fast startup and a small memory footprint. By day I build cloud-native services with Quarkus and AWS at Act | BMW, and I'm an Oracle ACE Associate. The rest of my time goes to the Quarkus ecosystem, where I review, triage and ship code. Before code, I taught music for seven years.
 
 ## ❯ maintain
 
