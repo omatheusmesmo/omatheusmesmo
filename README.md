@@ -1,147 +1,60 @@
-<div align="center">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/header-dark.png">
+  <img src="assets/header-light.png" width="100%" alt="omatheusmesmo --help: Java and Quarkus engineer, open source maintainer and speaker. I write about framework internals and how to get into open source.">
+</picture>
 
-# 👋 Hey there, I'm Matheus Oliveira!
+[`--blog`](https://blog.omatheusmesmo.dev/en/) &nbsp;
+[`--newsletter`](https://news.omatheusmesmo.dev/) &nbsp;
+[`--talks`](https://talks.omatheusmesmo.dev/) &nbsp;
+[`--youtube`](https://www.youtube.com/channel/UC-agksQ5-WT4l-fnbczYxeA) &nbsp;
+[`--linkedin`](https://www.linkedin.com/in/omatheusmesmo) &nbsp;
+[`--email`](mailto:hi@omatheusmesmo.dev)
 
-<div align="center">
-<img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=22&duration=1500&pause=3000&color=ED8B00&center=true&vCenter=true&width=900&height=40&lines=Backend+Software+Engineer+%7C+Open+Source+Contributor+%7C+AWS+Certified" alt="Typing SVG" />
-<br/>
-<img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=22&duration=1500&pause=3000&color=ED8B00&center=true&vCenter=true&width=900&height=40&lines=I+help+professional+Java+developers+master+the+Quarkus+Way%2C" alt="Typing SVG" />
-<br/>
-<img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=22&duration=1500&pause=3000&color=ED8B00&center=true&vCenter=true&width=900&height=40&lines=build+high-performing+apps%2C+and+become+highly+valued+engineers" alt="Typing SVG" />
-<br/>
-<img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=22&duration=1500&pause=3000&color=ED8B00&center=true&vCenter=true&width=900&height=40&lines=Soli+Deo+Gloria" alt="Typing SVG" />
-</div>
+I help Java developers learn the Quarkus Way: build-time wiring, fast startup and a small memory footprint. By day I build cloud-native services with Quarkus and AWS at Act | BMW. The rest of my time goes to the Quarkus ecosystem, where I review, triage and ship code. Before code, I taught music for seven years.
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/omatheusmesmo)
-[![Blog](https://img.shields.io/badge/Blog-FF5722?style=for-the-badge&logo=blogger&logoColor=white)](https://blog.omatheusmesmo.dev/en/)
-[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:hi@omatheusmesmo.dev)
-[![GitHub](https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white)](https://github.com/omatheusmesmo)
-</div>
+## ❯ maintain
 
----
+| Project | Role |
+| --- | --- |
+| [Quarkus LangChain4j](https://github.com/quarkiverse/quarkus-langchain4j) | Triage maintainer, [#6 all-time contributor](https://github.com/quarkiverse/quarkus-langchain4j/graphs/contributors) by lines of code, [62 PRs merged](https://github.com/quarkiverse/quarkus-langchain4j/pulls?q=is%3Apr+author%3Aomatheusmesmo+is%3Amerged) |
+| [Quarkus Vault](https://github.com/quarkiverse/quarkus-vault) | Maintainer (Quarkiverse) |
+| [Quarkus Bucket4j](https://github.com/quarkiverse/quarkus-bucket4j) | Maintainer (Quarkiverse) |
+| [Quarkus Discord4J](https://github.com/quarkiverse/quarkus-discord4j) | Maintainer (Quarkiverse) |
+| [Quarkus Snappy](https://github.com/quarkiverse/quarkus-snappy) | Maintainer (Quarkiverse) |
+| [pt.quarkus.io](https://github.com/quarkusio/pt.quarkus.io) | Maintainer of the Brazilian Portuguese Quarkus site, where it all started |
+| [ThrillhouseBot](https://github.com/devops-thiago/ThrillhouseBot) | Maintainer of the AI pull request reviewer, a GitHub App built with Quarkus and GraalVM native, [#3 all-time contributor](https://github.com/devops-thiago/ThrillhouseBot/graphs/contributors) by commits |
 
-## 💫 About Me
+## ❯ contribute
 
-Most Java developers know Quarkus. Few understand the **Quarkus Way**.
+- [**Quarkus**](https://github.com/quarkusio/quarkus/pulls?q=is%3Apr+author%3Aomatheusmesmo+is%3Amerged): core and docs, 17 PRs merged
+- [**Floci**](https://github.com/floci-io/floci/pulls?q=is%3Apr+author%3Aomatheusmesmo+is%3Amerged): the free local AWS emulator built on Quarkus, [#13 all-time contributor](https://github.com/floci-io/floci/graphs/contributors) by commits, 128 PRs merged
+- Also: [LangChain4j](https://github.com/langchain4j/langchain4j/pulls?q=is%3Apr+author%3Aomatheusmesmo), [Quarkus Roq](https://github.com/quarkiverse/quarkus-roq/pulls?q=is%3Apr+author%3Aomatheusmesmo), [Qute Web](https://github.com/quarkiverse/quarkus-qute-web/pulls?q=is%3Apr+author%3Aomatheusmesmo), [OpenAPI Generator](https://github.com/quarkiverse/quarkus-openapi-generator/pulls?q=is%3Apr+author%3Aomatheusmesmo), [Jakarta Servlet](https://github.com/jakartaee/servlet/pulls?q=is%3Apr+author%3Aomatheusmesmo)
 
-The Quarkus Way is more than using a framework. It is a shift in how you think about building Java applications: startup in milliseconds, minimal memory footprint, compile-time optimization, and developer joy through live reload. When you master this approach, you stop building Java apps the old way and start building software that is truly cloud native.
+## ❯ build
 
-I help professional Java developers make that shift.
+- [**Qlawkus**](https://github.com/omatheusmesmo/Qlawkus): an autonomous personal engineering agent built with Quarkus LangChain4j
+- [**vintelli**](https://github.com/omatheusmesmo/vintelli): an IntelliJ-like terminal IDE for Java, built with Quarkus and TamboUI, that hosts AI coding agents
+- [**mvn-ding**](https://github.com/omatheusmesmo/mvn-ding): Maven goes ding, a native desktop notification with sound when your build ends
+- [**ecommerce-microservices**](https://github.com/omatheusmesmo/ecommerce-microservices): Quarkus, Kafka and Debezium microservices with a transactional outbox, idempotent consumers, dead-letter queues and Grafana and Jaeger tracing
+- [**SelfMat-NES-Emulator**](https://github.com/omatheusmesmo/SelfMat-NES-Emulator): a Nintendo Entertainment System emulator written from scratch in Java (work in progress)
 
-🔹 **Open Source Contributions Across the Quarkus Ecosystem**
-
-- **Quarkus LangChain4j** — Built the `@OnThinking` annotation for reasoning output handlers, added named embedding store support across six databases (pgvector, Chroma, Milvus, Neo4j, Weaviate, Qdrant), introduced the Oracle embedding store extension, implemented audio transcription for OpenAI, added support for additional model options in Ollama, and enabled named OIDC clients in OidcClientMcpAuthProvider.
-- **Quarkus Roq & Qute Web** — Enhanced the Roq Editor with SSH agent integration for secure git sync, and added GFM alert block support to the Qute Web markdown plugin.
-- **pt.quarkus.io** — As maintainer of the Brazilian Portuguese translation, I fixed broken guides after upstream Web Components migration, improved contributor onboarding with CONTRIBUTING.md, and translated key documentation.
-- **Quarkus Core** — Contributed Javadoc for build item documentation (ApplicationInfoBuildItem, AdditionalClassLoaderResourcesBuildItem).
-
-🔹 **Production Experience at Scale**
-
-AWS Certified and focused on cloud-native architectures. As a Software Engineer at **BMW Group TechWorks Brasil powered by act digital**, I build cloud-native applications with Quarkus, Angular, and AWS. My broader background includes Spring Boot, messaging (Kafka, RabbitMQ, SQS/SNS), and CI/CD automation.
-
-🔹 **From Music to Code**
-
-My path to software engineering was unconventional. Before code, I spent seven years as a music teacher, developing the analytical ear and collaborative discipline that now drive my work in agile teams. That background taught me something valuable: the best engineers, like the best musicians, are the ones who listen before they play.
-
-If you are building with Quarkus, contributing to the ecosystem, or looking for someone who lives the Quarkus Way, let's connect.
-
-📧 **Get in touch:** [hi@omatheusmesmo.dev](mailto:hi@omatheusmesmo.dev)
-
----
-## 🌟 Open Source Contributions
-
-> I believe in the power of Open Source! Here are some projects where I've left my mark:
-
-### 🔥 Main Contributions
-
-<table border="0" width="100%">
-<tr>
-<td width="50%" valign="top">
-<h4>
-<a href="https://github.com/quarkiverse/quarkus-langchain4j">Quarkus LangChain4j</a> 🤖
-&nbsp; ⭐ <img src="https://img.shields.io/github/stars/quarkiverse/quarkus-langchain4j?style=flat&labelColor=0d1117&color=0d1117" align="center" />
-&nbsp; 🍴 <img src="https://img.shields.io/github/forks/quarkiverse/quarkus-langchain4j?style=flat&labelColor=0d1117&color=0d1117" align="center" />
-</h4>
-<p>AI integration for Quarkus with LangChain4j.</p>
-<p>
-🔗 <b>My PRs:</b> <a href="https://github.com/quarkiverse/quarkus-langchain4j/pull/2460">#2460</a>, <a href="https://github.com/quarkiverse/quarkus-langchain4j/pull/2494">#2494</a>, <a href="https://github.com/quarkiverse/quarkus-langchain4j/pull/2497">#2497</a>, <a href="https://github.com/quarkiverse/quarkus-langchain4j/pull/2516">#2516</a> |
-<a href="https://github.com/quarkiverse/quarkus-langchain4j/pulls?q=is%3Apr+author%3Aomatheusmesmo">View all</a>
-</p>
-</td>
-<td width="50%" valign="top">
-<h4>
-<a href="https://github.com/quarkusio/quarkus">Quarkus</a> 🚀
-&nbsp; ⭐ <img src="https://img.shields.io/github/stars/quarkusio/quarkus?style=flat&labelColor=0d1117&color=0d1117" align="center" />
-&nbsp; 🍴 <img src="https://img.shields.io/github/forks/quarkusio/quarkus?style=flat&labelColor=0d1117&color=0d1117" align="center" />
-</h4>
-<p>Kubernetes-native Java framework. Core & Docs.</p>
-<p>
-🔗 <b>My PRs:</b> <a href="https://github.com/quarkusio/quarkus/pull/48430">#48430</a>, <a href="https://github.com/quarkusio/quarkus/pull/47374">#47374</a> |
-<a href="https://github.com/quarkusio/quarkus/pulls?q=is%3Apr+author%3Aomatheusmesmo">View all</a>
-</p>
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-<h4>
-<a href="https://github.com/quarkiverse/quarkus-roq">Quarkus Roq</a> 🌐
-&nbsp; ⭐ <img src="https://img.shields.io/github/stars/quarkiverse/quarkus-roq?style=flat&labelColor=0d1117&color=0d1117" align="center" />
-&nbsp; 🍴 <img src="https://img.shields.io/github/forks/quarkiverse/quarkus-roq?style=flat&labelColor=0d1117&color=0d1117" align="center" />
-</h4>
-<p>Static site generator for Quarkus. Editor & Theme contributions.</p>
-<p>
-🔗 <b>My PRs:</b> <a href="https://github.com/quarkiverse/quarkus-roq/pull/933">#933</a>, <a href="https://github.com/quarkiverse/quarkus-roq/pull/830">#830</a> |
-<a href="https://github.com/quarkiverse/quarkus-roq/pulls?q=is%3Apr+author%3Aomatheusmesmo">View all</a>
-</p>
-</td>
-<td width="50%" valign="top">
-<h4>
-<a href="https://github.com/quarkusio/pt.quarkus.io">pt.quarkus.io</a> 🇧🇷
-&nbsp; ⭐ <img src="https://img.shields.io/github/stars/quarkusio/pt.quarkus.io?style=flat&labelColor=0d1117&color=0d1117" align="center" />
-&nbsp; 🍴 <img src="https://img.shields.io/github/forks/quarkusio/pt.quarkus.io?style=flat&labelColor=0d1117&color=0d1117" align="center" />
-</h4>
-<p><b>Maintainer</b>. Brazilian Portuguese localization of the official Quarkus website.</p>
-<p>🔗 <b>My PRs:</b> <a href="https://github.com/quarkusio/pt.quarkus.io/pulls?q=is%3Apr+author%3Aomatheusmesmo">View all</a></p>
-</td>
-</tr>
-</table>
-
-### 📦 Ecosystem & Other Contributions
-
-* **[quarkus-discord4j](https://github.com/quarkiverse/quarkus-discord4j)** — Discord bot integration for Quarkus &nbsp;&nbsp; 🔗 [My PRs](https://github.com/quarkiverse/quarkus-discord4j/pulls?q=is%3Apr+author%3Aomatheusmesmo)
-* **[quarkus-qute-web](https://github.com/quarkiverse/quarkus-qute-web)** — Added GFM Alerts (admonition blocks) support to the Qute Web markdown plugin &nbsp;&nbsp; 🔗 [My PRs](https://github.com/quarkiverse/quarkus-qute-web/pulls?q=is%3Apr+author%3Aomatheusmesmo)
-* **[LangChain4j](https://github.com/langchain4j/langchain4j)** — Upstream contributions to the LangChain4j framework &nbsp;&nbsp; 🔗 [My PRs](https://github.com/langchain4j/langchain4j/pulls?q=is%3Apr+author%3Aomatheusmesmo)
-* **[quarkus-openapi-generator](https://github.com/quarkiverse/quarkus-openapi-generator)** — Hot deployment of OpenAPI files in dev mode &nbsp;&nbsp; 🔗 [My PRs](https://github.com/quarkiverse/quarkus-openapi-generator/pulls?q=is%3Apr+author%3Aomatheusmesmo)
-* **[JNoSQL](https://github.com/JNOSQL/jnosql.github.io)** — Jakarta NoSQL framework for scalable Java apps &nbsp;&nbsp; 🔗 [My PRs](https://github.com/JNOSQL/jnosql.github.io/pulls?q=is%3Apr+author%3Aomatheusmesmo)
-* **[BuildCLI](https://github.com/BuildCLI/BuildCLI)** — Maintainer. Task automation tool for Java projects &nbsp;&nbsp; 🔗 [My PRs](https://github.com/BuildCLI/BuildCLI/pulls?q=is%3Apr+author%3Aomatheusmesmo)
-* **[Jakarta Servlet](https://github.com/jakartaee/servlet)** — Evolution of the Jakarta Servlet Specification &nbsp;&nbsp; 🔗 [My PRs](https://github.com/jakartaee/servlet/pulls?q=is%3Apr+author%3Aomatheusmesmo)
-* **[qlawkus](https://github.com/omatheusmesmo/qlawkus)** — OpenClaw clone built with Quarkus LangChain4j: autonomous engineering agent &nbsp;&nbsp; 🔗 [Repo](https://github.com/omatheusmesmo/qlawkus)
-* **[awesomeyou](https://github.com/wellwelwel/awesomeyou)** — Highlighting the human side of Brazilian Open Source &nbsp;&nbsp; 🔗 [My PRs](https://github.com/wellwelwel/awesomeyou/pulls?q=is%3Apr+author%3Aomatheusmesmo)
-
-<div align="center">
-
-</div>
-
----
-## 📝 Latest Blog Posts
-
-> Writing about Java, cloud-native architectures, and open source
+## ❯ write
 
 <!-- BLOG-POST-LIST:START -->
 
-- **[Java Application Analysis in Practice: What to Measure, How to Investigate, and Where Agents Fit](https://blog.omatheusmesmo.dev/en/posts/java-application-analysis-with-and-without-agents/)**  
+- **[Java Application Analysis in Practice: What to Measure, How to Investigate, and Where Agents Fit](https://blog.omatheusmesmo.dev/en/posts/java-application-analysis-with-and-without-agents/)**
   Practical guide to Java application performance analysis and diagnostics: open-model load, real TTFR and RSS, startup and runtime flamegraphs, Quarkus JFR, Native Memory Tracking, pidstat, JMH, agent-assisted analysis via Jafar MCP and jvm-heap-dump-mcp, plus production tools.
 
-- **[Quarkus 4: what changes without breaking the build](https://blog.omatheusmesmo.dev/en/posts/quarkus-4-changes-that-still-compile/)**  
+- **[Quarkus 4: what changes without breaking the build](https://blog.omatheusmesmo.dev/en/posts/quarkus-4-changes-that-still-compile/)**
   A Quarkus 4 migration guide organized by symptom: how to use quarkus update and what to review in the diff, Jackson 3 behavior changes, the new OpenTelemetry sampling and protocol defaults, the new minimum database versions for Hibernate and the settings that bring back the previous behavior, all compared between Quarkus 3.40.2 and 4.0.1.
 
-- **[How to configure IBM Bob's permissions, step by step](https://blog.omatheusmesmo.dev/en/posts/ibm-bob-how-to-configure-permissions/)**  
+- **[How to configure IBM Bob's permissions, step by step](https://blog.omatheusmesmo.dev/en/posts/ibm-bob-how-to-configure-permissions/)**
   Step by step guide to configuring IBM Bob approvals in settings.json: allowed_permissions, approvedCommands, deniedCommands and the longer-prefix rule, permissionOptions, custom modes with fileRegex, a test routine, and the pitfalls found in Bob Shell 2.1.0.
 
-- **[Oracle Cloud on localhost with floci-oci](https://blog.omatheusmesmo.dev/en/posts/floci-oci-oracle-cloud-localhost/)**  
+- **[Oracle Cloud on localhost with floci-oci](https://blog.omatheusmesmo.dev/en/posts/floci-oci-oracle-cloud-localhost/)**
   Hands-on guide to floci-oci 0.7.0, the free open source Oracle Cloud Infrastructure emulator. Build a Quarkus expense receipts service on OCI Database with PostgreSQL (password from a Vault secret, TLS verify-full), Object Storage pre-authenticated uploads, Queue with a dead-letter queue and KMS envelope encryption. Test it with Testcontainers, drive it from the unmodified OCI CLI and provision it with Terraform and OpenTofu, with a zero drift plan.
 
-- **[IBM Bob and the bet on repeatable modernization](https://blog.omatheusmesmo.dev/en/posts/ibm-bob-code-agent-modernization/)**  
+- **[IBM Bob and the bet on repeatable modernization](https://blog.omatheusmesmo.dev/en/posts/ibm-bob-code-agent-modernization/)**
   IBM Bob in 2026: the V2 architecture, the Agent, Plan and Ask modes, model routing, the Premium Packages for Java, IBM i and IBM Z, Bobcoin pricing, how it compares with Claude Code and Codex, and how to adopt the agent in a team with permissions and cost control.
 
 <details>
@@ -199,11 +112,7 @@ If you are building with Quarkus, contributing to the ecosystem, or looking for 
 
 <!-- BLOG-POST-LIST:END -->
 
----
-
-## 🎬 Latest Videos
-
-> Sharing knowledge through video content
+## ❯ watch
 
 <!-- YOUTUBE-VIDEO-LIST:START -->
 
@@ -215,11 +124,9 @@ If you are building with Quarkus, contributing to the ecosystem, or looking for 
 
 <!-- YOUTUBE-VIDEO-LIST:END -->
 
----
+## ❯ brew
 
-## ☕ Matheus' Brew
-
-> A curated newsletter with the most interesting tech finds from around the internet.
+[Matheus' Brew](https://brew.omatheusmesmo.dev/) is a hand-curated tech newsletter.
 
 <!-- BREW-LIST:START -->
 
@@ -228,11 +135,7 @@ If you are building with Quarkus, contributing to the ecosystem, or looking for 
 
 <!-- BREW-LIST:END -->
 
----
-
-## 🎤 Talks & Events
-
-> 🎯 Sharing insights and experiences at tech events and meetups.
+## ❯ talk
 
 - **October, 2026** - [SouJava JUG](https://www.youtube.com/watch?v=_N88_NQJ-ng): *From Nobody to Go-To: why you should contribute to open source*
 - **September, 2026** - [The Developers Conference (São Paulo)](https://thedevconf.com/palestrante/MatheusOliveiradaSilva): *Quarkus LangChain4j Workshop: Integrating Java Applications with LLMs*
@@ -241,7 +144,7 @@ If you are building with Quarkus, contributing to the ecosystem, or looking for 
 - **April, 2026** - [Quarkus Club](https://www.youtube.com/live/j3949gFKMKk?si=AqEpGpbCsi3Zgov0): *Contribute to Quarkus* - *Open your first PR*
 
 <details>
-<summary>📂 <b>View all talks (9 more)</b></summary>
+<summary><b>View all talks (9 more)</b></summary>
 
 - **October, 2026** - [Brasil JUG](https://www.youtube.com/live/L6jYwUyl2ls): *Group Mentorship: How to Stand Out as a Dev in the Age of AI*
 - **September, 2026** - [The Developers Conference (São Paulo)](https://thedevconf.com/palestrante/MatheusOliveiradaSilva): *Level Up Your Career with Open-Source: From User to Builder (Mentorship)*
@@ -255,102 +158,6 @@ If you are building with Quarkus, contributing to the ecosystem, or looking for 
 
 </details>
 
-<div align="center">
-
-</div>
-
 ---
 
-## 🚀 My Projects
-
-> Here are some projects I built from scratch. Each one represents a different technical challenge and unique learnings!
-
-<table>
-<tr>
-<td width="50%">
-
-### 🛒 [ShoppMate](https://github.com/omatheusmesmo/ShoppMate)
-**Full-stack smart shopping list management**
-
-<p>
-<img src="https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white" />
-<img src="https://img.shields.io/badge/Spring-6DB33F?style=flat-square&logo=spring&logoColor=white" />
-<img src="https://img.shields.io/badge/Angular-DD0031?style=flat-square&logo=angular&logoColor=white" />
-<img src="https://img.shields.io/badge/PostgreSQL-316192?style=flat-square&logo=postgresql&logoColor=white" />
-</p>
-
-Complete solution for smart shopping list management with custom categories, measurement units, and real-time collaboration.
-
-<p>
-⭐ <img src="https://img.shields.io/github/stars/omatheusmesmo/ShoppMate?style=flat&labelColor=0d1117&color=0d1117" align="center" />
-&nbsp; 🍴 <img src="https://img.shields.io/github/forks/omatheusmesmo/ShoppMate?style=flat&labelColor=0d1117&color=0d1117" align="center" />
-</p>
-
-</td>
-<td width="50%">
-
-### 🏗️ [ecommerce-microservices](https://github.com/omatheusmesmo/ecommerce-microservices)
-**High-performance microservices with Quarkus**
-
-<p>
-<img src="https://img.shields.io/badge/Quarkus-4695EB?style=flat-square&logo=quarkus&logoColor=white" />
-<img src="https://img.shields.io/badge/Kafka-231F20?style=flat-square&logo=apache-kafka&logoColor=white" />
-<img src="https://img.shields.io/badge/PostgreSQL-316192?style=flat-square&logo=postgresql&logoColor=white" />
-<img src="https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white" />
-</p>
-
-Cloud-native microservices architecture with Transactional Outbox, Debezium CDC, JWT Auth, and multi-database support. Monitoring with Grafana/Jaeger.
-
-<p>
-⭐ <img src="https://img.shields.io/github/stars/omatheusmesmo/ecommerce-microservices?style=flat&labelColor=0d1117&color=0d1117" align="center" />
-&nbsp; 🍴 <img src="https://img.shields.io/github/forks/omatheusmesmo/ecommerce-microservices?style=flat&labelColor=0d1117&color=0d1117" align="center" />
-</p>
-
-</td>
-</tr>
-
-<tr>
-<td width="50%">
-
-### 🎮 [SelfMat-NES-Emulator](https://github.com/omatheusmesmo/SelfMat-NES-Emulator)
-**Nintendo Entertainment System emulator**
-
-<p>
-<img src="https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white" />
-<img src="https://img.shields.io/badge/Emulation-000000?style=flat-square&logo=nintendo&logoColor=white" />
-</p>
-
-NES emulator built from scratch in Java (WIP). Replicating NES hardware in software to run classic games on modern platforms.
-
-<p>
-⭐ <img src="https://img.shields.io/github/stars/omatheusmesmo/SelfMat-NES-Emulator?style=flat&labelColor=0d1117&color=0d1117" align="center" />
-&nbsp; 🍴 <img src="https://img.shields.io/github/forks/omatheusmesmo/SelfMat-NES-Emulator?style=flat&labelColor=0d1117&color=0d1117" align="center" />
-</p>
-
-</td>
-<td width="50%">
-
-### 🤖 [qlawkus](https://github.com/omatheusmesmo/qlawkus)
-**Autonomous Personal Engineering Agent**
-
-<p>
-<img src="https://img.shields.io/badge/Quarkus-4695EB?style=flat-square&logo=quarkus&logoColor=white" />
-<img src="https://img.shields.io/badge/LangChain4j-4695EB?style=flat-square&logo=quarkus&logoColor=white" />
-</p>
-
-OpenClaw clone built with Quarkus LangChain4j. An autonomous engineering agent that can plan, code, and execute tasks.
-
-<p>
-⭐ <img src="https://img.shields.io/github/stars/omatheusmesmo/qlawkus?style=flat&labelColor=0d1117&color=0d1117" align="center" />
-&nbsp; 🍴 <img src="https://img.shields.io/github/forks/omatheusmesmo/qlawkus?style=flat&labelColor=0d1117&color=0d1117" align="center" />
-</p>
-
-</td>
-</tr>
-</table>
-
-<div align="center">
-
-</div>
-
-
+<sub>Soli Deo Gloria</sub>
