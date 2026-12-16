@@ -8,7 +8,9 @@
 [`--talks`](https://talks.omatheusmesmo.dev/) &nbsp;
 [`--youtube`](https://www.youtube.com/channel/UC-agksQ5-WT4l-fnbczYxeA) &nbsp;
 [`--linkedin`](https://www.linkedin.com/in/omatheusmesmo) &nbsp;
-[`--email`](mailto:hi@omatheusmesmo.dev)
+[`--x`](https://x.com/omatheusmesmo_) &nbsp;
+[`--email`](mailto:hi@omatheusmesmo.dev) &nbsp;
+[`--invite`](mailto:hi@omatheusmesmo.dev?subject=Speaking%20invitation)
 
 I help Java developers learn the Quarkus Way: build-time wiring, fast startup and a small memory footprint. By day I build cloud-native services with Quarkus and AWS at Act | BMW, and I'm an Oracle ACE Associate. The rest of my time goes to the Quarkus ecosystem, where I review, triage and ship code. Before code, I taught music for seven years.
 
@@ -136,6 +138,8 @@ I help Java developers learn the Quarkus Way: build-time wiring, fast startup an
 <!-- BREW-LIST:END -->
 
 ## ❯ talk
+
+[`--invite`](mailto:hi@omatheusmesmo.dev?subject=Speaking%20invitation) bring me to your event, based in Brazil (GMT-3).
 
 - **October, 2026** - [SouJava JUG](https://www.youtube.com/watch?v=_N88_NQJ-ng): *From Nobody to Go-To: why you should contribute to open source*
 - **September, 2026** - [The Developers Conference (São Paulo)](https://thedevconf.com/palestrante/MatheusOliveiradaSilva): *Quarkus LangChain4j Workshop: Integrating Java Applications with LLMs*
