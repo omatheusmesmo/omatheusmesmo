@@ -18,7 +18,7 @@ I help Java developers learn the Quarkus Way: build-time wiring, fast startup an
 
 | Project | Role |
 | --- | --- |
-| [Quarkus LangChain4j](https://github.com/quarkiverse/quarkus-langchain4j) | Triage maintainer, [#6 all-time contributor](https://github.com/quarkiverse/quarkus-langchain4j/graphs/contributors) by lines of code, [62 PRs merged](https://github.com/quarkiverse/quarkus-langchain4j/pulls?q=is%3Apr+author%3Aomatheusmesmo+is%3Amerged) |
+| [Quarkus LangChain4j](https://github.com/quarkiverse/quarkus-langchain4j) | Triage maintainer, all-time [#6 by lines of code and #9 by commits](https://github.com/quarkiverse/quarkus-langchain4j/graphs/contributors), [62 PRs merged](https://github.com/quarkiverse/quarkus-langchain4j/pulls?q=is%3Apr+author%3Aomatheusmesmo+is%3Amerged) |
 | [Quarkus Vault](https://github.com/quarkiverse/quarkus-vault) | Maintainer (Quarkiverse) |
 | [Quarkus Bucket4j](https://github.com/quarkiverse/quarkus-bucket4j) | Maintainer (Quarkiverse) |
 | [Quarkus Discord4J](https://github.com/quarkiverse/quarkus-discord4j) | Maintainer (Quarkiverse) |
