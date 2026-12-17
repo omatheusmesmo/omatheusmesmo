@@ -118,11 +118,11 @@ I help Java developers learn the Quarkus Way: build-time wiring, fast startup an
 
 <!-- YOUTUBE-VIDEO-LIST:START -->
 
+- [Context compaction in Quarkus LangChain4j 2.0](https://www.youtube.com/watch?v=RqoNWK-Lfpc)
 - [Quarkus LangChain4j 2.0: what changed since 1.15short](https://www.youtube.com/watch?v=NoB1YjZhxOw)
 - [How to get a FREE API Key to use AI a lot | Quarkus LangChain4j Workshop - Step 00](https://www.youtube.com/watch?v=RCJ3okhcKJk)
 - [A gift for you.](https://www.youtube.com/watch?v=m5_BLOTBbzE)
 - [How I Got Started in Open-Source](https://www.youtube.com/watch?v=WjhH5EZJAAc)
-- [RAG in Quarkus LangChain4j: From EasyRAG to Full Control](https://www.youtube.com/watch?v=Di52m2yExrE)
 
 <!-- YOUTUBE-VIDEO-LIST:END -->
 
