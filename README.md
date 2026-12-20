@@ -44,6 +44,9 @@ I help Java developers learn the Quarkus Way: build-time wiring, fast startup an
 
 <!-- BLOG-POST-LIST:START -->
 
+- **[The electronic brain was already coming for your job in 1961](https://blog.omatheusmesmo.dev/en/posts/electronic-brain-ai-jobs/)**  
+  The fear that AI will wipe out jobs is nearly identical to the automation panic of the 1950s and 1960s. I went back to the newspapers, papers and government reports of the time to see what people said, what computing cost and what happened next.
+
 - **[Java Application Analysis in Practice: What to Measure, How to Investigate, and Where Agents Fit](https://blog.omatheusmesmo.dev/en/posts/java-application-analysis-with-and-without-agents/)**  
   Practical guide to Java application performance analysis and diagnostics: open-model load, real TTFR and RSS, startup and runtime flamegraphs, Quarkus JFR, Native Memory Tracking, pidstat, JMH, agent-assisted analysis via Jafar MCP and jvm-heap-dump-mcp, plus production tools.
 
@@ -56,12 +59,10 @@ I help Java developers learn the Quarkus Way: build-time wiring, fast startup an
 - **[Oracle Cloud on localhost with floci-oci](https://blog.omatheusmesmo.dev/en/posts/floci-oci-oracle-cloud-localhost/)**  
   Hands-on guide to floci-oci 0.7.0, the free open source Oracle Cloud Infrastructure emulator. Build a Quarkus expense receipts service on OCI Database with PostgreSQL (password from a Vault secret, TLS verify-full), Object Storage pre-authenticated uploads, Queue with a dead-letter queue and KMS envelope encryption. Test it with Testcontainers, drive it from the unmodified OCI CLI and provision it with Terraform and OpenTofu, with a zero drift plan.
 
-- **[IBM Bob and the bet on repeatable modernization](https://blog.omatheusmesmo.dev/en/posts/ibm-bob-code-agent-modernization/)**  
-  IBM Bob in 2026: the V2 architecture, the Agent, Plan and Ask modes, model routing, the Premium Packages for Java, IBM i and IBM Z, Bobcoin pricing, how it compares with Claude Code and Codex, and how to adopt the agent in a team with permissions and cost control.
-
 <details>
-<summary>📂 <b>View all posts (48 more)</b></summary>
+<summary>📂 <b>View all posts (49 more)</b></summary>
 
+- [IBM Bob and the bet on repeatable modernization](https://blog.omatheusmesmo.dev/en/posts/ibm-bob-code-agent-modernization/)
 - [Inside the Quarkus reactive core, part 4: reactive or virtual threads in Quarkus 4](https://blog.omatheusmesmo.dev/en/posts/quarkus-4-reactive-or-virtual-threads/)
 - [Inside the Quarkus reactive core, part 3: a Uni is a recipe, not a result](https://blog.omatheusmesmo.dev/en/posts/mutiny-uni-recipe-not-result/)
 - [Inside the Quarkus reactive core, part 2: who runs your code](https://blog.omatheusmesmo.dev/en/posts/quarkus-who-runs-your-code/)
