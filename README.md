@@ -119,11 +119,11 @@ I help Java developers learn the Quarkus Way: build-time wiring, fast startup an
 
 <!-- YOUTUBE-VIDEO-LIST:START -->
 
+- [Quarkus Mutation Testing 0.1.0: catch deleted annotations in 30 to 60 ms per mutant](https://www.youtube.com/watch?v=W5U4XoBLUAs)
 - [Agents as CDI beans in Quarkus LangChain4j 2.0](https://www.youtube.com/watch?v=6fUxMZlEYxE)
 - [AI services as CDI classes in Quarkus LangChain4j 2.0](https://www.youtube.com/watch?v=udMlrhjkioY)
 - [Context compaction in Quarkus LangChain4j 2.0](https://www.youtube.com/watch?v=RqoNWK-Lfpc)
 - [Quarkus LangChain4j 2.0: what changed since 1.15](https://www.youtube.com/watch?v=NoB1YjZhxOw)
-- [How to get a FREE API Key to use AI a lot | Quarkus LangChain4j Workshop - Step 00](https://www.youtube.com/watch?v=RCJ3okhcKJk)
 
 <!-- YOUTUBE-VIDEO-LIST:END -->
 
