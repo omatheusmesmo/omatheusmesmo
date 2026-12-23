@@ -44,19 +44,19 @@ I help Java developers learn the Quarkus Way: build-time wiring, fast startup an
 
 <!-- BLOG-POST-LIST:START -->
 
-- **[The electronic brain was already coming for your job in 1961](https://blog.omatheusmesmo.dev/en/posts/electronic-brain-ai-jobs/)**
+- **[The electronic brain was already coming for your job in 1961](https://blog.omatheusmesmo.dev/en/posts/electronic-brain-ai-jobs/)**\
   The fear that AI will wipe out jobs is nearly identical to the automation panic of the 1950s and 1960s. I went back to the newspapers, papers and government reports of the time to see what people said, what computing cost and what happened next.
 
-- **[Java Application Analysis in Practice: What to Measure, How to Investigate, and Where Agents Fit](https://blog.omatheusmesmo.dev/en/posts/java-application-analysis-with-and-without-agents/)**
+- **[Java Application Analysis in Practice: What to Measure, How to Investigate, and Where Agents Fit](https://blog.omatheusmesmo.dev/en/posts/java-application-analysis-with-and-without-agents/)**\
   Practical guide to Java application performance analysis and diagnostics: open-model load, real TTFR and RSS, startup and runtime flamegraphs, Quarkus JFR, Native Memory Tracking, pidstat, JMH, agent-assisted analysis via Jafar MCP and jvm-heap-dump-mcp, plus production tools.
 
-- **[Quarkus 4: what changes without breaking the build](https://blog.omatheusmesmo.dev/en/posts/quarkus-4-changes-that-still-compile/)**
+- **[Quarkus 4: what changes without breaking the build](https://blog.omatheusmesmo.dev/en/posts/quarkus-4-changes-that-still-compile/)**\
   A Quarkus 4 migration guide organized by symptom: how to use quarkus update and what to review in the diff, Jackson 3 behavior changes, the new OpenTelemetry sampling and protocol defaults, the new minimum database versions for Hibernate and the settings that bring back the previous behavior, all compared between Quarkus 3.40.2 and 4.0.1.
 
-- **[How to configure IBM Bob's permissions, step by step](https://blog.omatheusmesmo.dev/en/posts/ibm-bob-how-to-configure-permissions/)**
+- **[How to configure IBM Bob's permissions, step by step](https://blog.omatheusmesmo.dev/en/posts/ibm-bob-how-to-configure-permissions/)**\
   Step by step guide to configuring IBM Bob approvals in settings.json: allowed_permissions, approvedCommands, deniedCommands and the longer-prefix rule, permissionOptions, custom modes with fileRegex, a test routine, and the pitfalls found in Bob Shell 2.1.0.
 
-- **[Oracle Cloud on localhost with floci-oci](https://blog.omatheusmesmo.dev/en/posts/floci-oci-oracle-cloud-localhost/)**
+- **[Oracle Cloud on localhost with floci-oci](https://blog.omatheusmesmo.dev/en/posts/floci-oci-oracle-cloud-localhost/)**\
   Hands-on guide to floci-oci 0.7.0, the free open source Oracle Cloud Infrastructure emulator. Build a Quarkus expense receipts service on OCI Database with PostgreSQL (password from a Vault secret, TLS verify-full), Object Storage pre-authenticated uploads, Queue with a dead-letter queue and KMS envelope encryption. Test it with Testcontainers, drive it from the unmodified OCI CLI and provision it with Terraform and OpenTofu, with a zero drift plan.
 
 <details>
@@ -119,11 +119,11 @@ I help Java developers learn the Quarkus Way: build-time wiring, fast startup an
 
 <!-- YOUTUBE-VIDEO-LIST:START -->
 
+- [Qlawkus 0.11.2: a self-hosted AI agent that is easier to watch, trust and run](https://www.youtube.com/watch?v=JLCa9VZRksk)
 - [Test Quarkus AI services with no API key: the Mock Model API](https://www.youtube.com/watch?v=h2PQZHpoapM)
 - [Quarkus Mutation Testing 0.1.0: catch deleted annotations in 30 to 60 ms per mutant](https://www.youtube.com/watch?v=W5U4XoBLUAs)
 - [Agents as CDI beans in Quarkus LangChain4j 2.0](https://www.youtube.com/watch?v=6fUxMZlEYxE)
 - [AI services as CDI classes in Quarkus LangChain4j 2.0](https://www.youtube.com/watch?v=udMlrhjkioY)
-- [Context compaction in Quarkus LangChain4j 2.0](https://www.youtube.com/watch?v=RqoNWK-Lfpc)
 
 <!-- YOUTUBE-VIDEO-LIST:END -->
 
