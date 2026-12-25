@@ -38,7 +38,7 @@ I help Java developers learn the Quarkus Way: build-time wiring, fast startup an
 - [**vintelli**](https://github.com/omatheusmesmo/vintelli): an IntelliJ-like terminal IDE for Java, built with Quarkus and TamboUI, that hosts AI coding agents
 - [**mvn-ding**](https://github.com/omatheusmesmo/mvn-ding): Maven goes ding, a native desktop notification with sound when your build ends
 - [**ecommerce-microservices**](https://github.com/omatheusmesmo/ecommerce-microservices): Quarkus, Kafka and Debezium microservices with a transactional outbox, idempotent consumers, dead-letter queues and Grafana and Jaeger tracing
-- [**SelfMat-NES-Emulator**](https://github.com/omatheusmesmo/SelfMat-NES-Emulator): a Nintendo Entertainment System emulator written from scratch in Java (work in progress)
+- [**SelfMat NES**](https://github.com/omatheusmesmo/selfmat-nes): a Nintendo Entertainment System emulator written from scratch in Java 25. It passes all 147 tests of AccuracyCoin and starts in milliseconds as a GraalVM native executable ([see it running](https://omatheusmesmo.github.io/selfmat-nes/))
 
 ## ❯ write
 
