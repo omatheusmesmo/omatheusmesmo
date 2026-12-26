@@ -119,11 +119,11 @@ I help Java developers learn the Quarkus Way: build-time wiring, fast startup an
 
 <!-- YOUTUBE-VIDEO-LIST:START -->
 
+- [Quarkus LangChain4j 2.0 in six chapters: compaction, CDI agents, mock API and more](https://www.youtube.com/watch?v=Gh8VYlNv7x4)
 - [Concurrent tools in streaming: my Quarkus LangChain4j 2.0 PR](https://www.youtube.com/watch?v=5lpNUtccVnc)
 - [Merry Christmas: Jesus Christ is born](https://www.youtube.com/watch?v=fHjIFaCt_v4)
 - [Qlawkus 0.11.2: a self-hosted AI agent that is easier to watch, trust and run](https://www.youtube.com/watch?v=JLCa9VZRksk)
 - [Test Quarkus AI services with no API key: the Mock Model API](https://www.youtube.com/watch?v=h2PQZHpoapM)
-- [Quarkus Mutation Testing 0.1.0: catch deleted annotations in 30 to 60 ms per mutant](https://www.youtube.com/watch?v=W5U4XoBLUAs)
 
 <!-- YOUTUBE-VIDEO-LIST:END -->
 
