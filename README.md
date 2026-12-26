@@ -124,6 +124,7 @@ I help Java developers learn the Quarkus Way: build-time wiring, fast startup an
 - [Merry Christmas: Jesus Christ is born](https://www.youtube.com/watch?v=fHjIFaCt_v4)
 - [Qlawkus 0.11.2: a self-hosted AI agent that is easier to watch, trust and run](https://www.youtube.com/watch?v=JLCa9VZRksk)
 - [Test Quarkus AI services with no API key: the Mock Model API](https://www.youtube.com/watch?v=h2PQZHpoapM)
+- [Catch AI Thinking Before It Leaks: @OnThinking in Quarkus LangChain4j](https://www.youtube.com/watch?v=L5XmvpVQ-yM)
 
 <!-- YOUTUBE-VIDEO-LIST:END -->
 
