@@ -124,7 +124,22 @@ I help Java developers learn the Quarkus Way: build-time wiring, fast startup an
 - [Merry Christmas: Jesus Christ is born](https://www.youtube.com/watch?v=fHjIFaCt_v4)
 - [Qlawkus 0.11.2: a self-hosted AI agent that is easier to watch, trust and run](https://www.youtube.com/watch?v=JLCa9VZRksk)
 - [Test Quarkus AI services with no API key: the Mock Model API](https://www.youtube.com/watch?v=h2PQZHpoapM)
+
+<details>
+<summary>📂 <b>View all videos (11 more)</b></summary>
+
+- [Quarkus Mutation Testing 0.1.0: catch deleted annotations in 30 to 60 ms per mutant](https://www.youtube.com/watch?v=W5U4XoBLUAs)
+- [Agents as CDI beans in Quarkus LangChain4j 2.0](https://www.youtube.com/watch?v=6fUxMZlEYxE)
+- [AI services as CDI classes in Quarkus LangChain4j 2.0](https://www.youtube.com/watch?v=udMlrhjkioY)
+- [Context compaction in Quarkus LangChain4j 2.0](https://www.youtube.com/watch?v=RqoNWK-Lfpc)
+- [Quarkus LangChain4j 2.0: what changed since 1.15](https://www.youtube.com/watch?v=NoB1YjZhxOw)
+- [How to get a FREE API Key to use AI a lot | Quarkus LangChain4j Workshop - Step 00](https://www.youtube.com/watch?v=RCJ3okhcKJk)
+- [A gift for you.](https://www.youtube.com/watch?v=m5_BLOTBbzE)
+- [How I Got Started in Open-Source](https://www.youtube.com/watch?v=WjhH5EZJAAc)
+- [RAG in Quarkus LangChain4j: From EasyRAG to Full Control](https://www.youtube.com/watch?v=Di52m2yExrE)
+- [Oracle AI Vector Search meets Quarkus LangChain4j](https://www.youtube.com/watch?v=-dug5R6H5Vw)
 - [Catch AI Thinking Before It Leaks: @OnThinking in Quarkus LangChain4j](https://www.youtube.com/watch?v=L5XmvpVQ-yM)
+</details>
 
 <!-- YOUTUBE-VIDEO-LIST:END -->
 
