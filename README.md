@@ -44,6 +44,9 @@ I help Java developers learn the Quarkus Way: build-time wiring, fast startup an
 
 <!-- BLOG-POST-LIST:START -->
 
+- **[Java on the desktop in 2027: the same screen in nine libraries](https://blog.omatheusmesmo.dev/en/posts/java-desktop-the-same-screen-in-nine-libraries/)**\
+  A hands-on comparison of the options for desktop applications in Java 25: Swing with FlatLaf, JavaFX, SWT, GTK 4 with Java-GI, Qt Jambi, Compose Multiplatform, Dear ImGui, SDL3 with the FFM API and JCEF, with Quarkus Desktop, Quarkus FX and Spring Boot, screenshots, startup, memory and verbosity.
+
 - **[The electronic brain was already coming for your job in 1961](https://blog.omatheusmesmo.dev/en/posts/electronic-brain-ai-jobs/)**\
   The fear that AI will wipe out jobs is nearly identical to the automation panic of the 1950s and 1960s. I went back to the newspapers, papers and government reports of the time to see what people said, what computing cost and what happened next.
 
@@ -56,12 +59,10 @@ I help Java developers learn the Quarkus Way: build-time wiring, fast startup an
 - **[How to configure IBM Bob's permissions, step by step](https://blog.omatheusmesmo.dev/en/posts/ibm-bob-how-to-configure-permissions/)**\
   Step by step guide to configuring IBM Bob approvals in settings.json: allowed_permissions, approvedCommands, deniedCommands and the longer-prefix rule, permissionOptions, custom modes with fileRegex, a test routine, and the pitfalls found in Bob Shell 2.1.0.
 
-- **[Oracle Cloud on localhost with floci-oci](https://blog.omatheusmesmo.dev/en/posts/floci-oci-oracle-cloud-localhost/)**\
-  Hands-on guide to floci-oci 0.7.0, the free open source Oracle Cloud Infrastructure emulator. Build a Quarkus expense receipts service on OCI Database with PostgreSQL (password from a Vault secret, TLS verify-full), Object Storage pre-authenticated uploads, Queue with a dead-letter queue and KMS envelope encryption. Test it with Testcontainers, drive it from the unmodified OCI CLI and provision it with Terraform and OpenTofu, with a zero drift plan.
-
 <details>
-<summary>📂 <b>View all posts (49 more)</b></summary>
+<summary>📂 <b>View all posts (50 more)</b></summary>
 
+- [Oracle Cloud on localhost with floci-oci](https://blog.omatheusmesmo.dev/en/posts/floci-oci-oracle-cloud-localhost/)
 - [IBM Bob and the bet on repeatable modernization](https://blog.omatheusmesmo.dev/en/posts/ibm-bob-code-agent-modernization/)
 - [Inside the Quarkus reactive core, part 4: reactive or virtual threads in Quarkus 4](https://blog.omatheusmesmo.dev/en/posts/quarkus-4-reactive-or-virtual-threads/)
 - [Inside the Quarkus reactive core, part 3: a Uni is a recipe, not a result](https://blog.omatheusmesmo.dev/en/posts/mutiny-uni-recipe-not-result/)
@@ -119,15 +120,16 @@ I help Java developers learn the Quarkus Way: build-time wiring, fast startup an
 
 <!-- YOUTUBE-VIDEO-LIST:START -->
 
+- [One Java app, nine desktop libraries: which window opens first?](https://www.youtube.com/watch?v=phlMHWyOwTo)
 - [Your agent ran the Maven build. You had left. | mvn-ding 0.2.0](https://www.youtube.com/watch?v=bssa0v6e9gE)
 - [Quarkus LangChain4j 2.0 in six chapters: compaction, CDI agents, mock API and more](https://www.youtube.com/watch?v=Gh8VYlNv7x4)
 - [Concurrent tools in streaming: my Quarkus LangChain4j 2.0 PR](https://www.youtube.com/watch?v=5lpNUtccVnc)
 - [Merry Christmas: Jesus Christ is born](https://www.youtube.com/watch?v=fHjIFaCt_v4)
-- [Qlawkus 0.11.2: a self-hosted AI agent that is easier to watch, trust and run](https://www.youtube.com/watch?v=JLCa9VZRksk)
 
 <details>
-<summary>📂 <b>View all videos (12 more)</b></summary>
+<summary>📂 <b>View all videos (13 more)</b></summary>
 
+- [Qlawkus 0.11.2: a self-hosted AI agent that is easier to watch, trust and run](https://www.youtube.com/watch?v=JLCa9VZRksk)
 - [Test Quarkus AI services with no API key: the Mock Model API](https://www.youtube.com/watch?v=h2PQZHpoapM)
 - [Quarkus Mutation Testing 0.1.0: catch deleted annotations in 30 to 60 ms per mutant](https://www.youtube.com/watch?v=W5U4XoBLUAs)
 - [Agents as CDI beans in Quarkus LangChain4j 2.0](https://www.youtube.com/watch?v=6fUxMZlEYxE)
