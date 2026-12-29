@@ -120,15 +120,16 @@ I help Java developers learn the Quarkus Way: build-time wiring, fast startup an
 
 <!-- YOUTUBE-VIDEO-LIST:START -->
 
+- [My AI agent spent 450,000 tokens a day doing nothing](https://www.youtube.com/watch?v=96nW2WNtTZ8)
 - [Why your Quarkus constructor runs twice](https://www.youtube.com/watch?v=e_N67hUW2ho)
 - [One Java app, nine desktop libraries: which window opens first?](https://www.youtube.com/watch?v=phlMHWyOwTo)
 - [Your agent ran the Maven build. You had left. | mvn-ding 0.2.0](https://www.youtube.com/watch?v=bssa0v6e9gE)
 - [Quarkus LangChain4j 2.0 in six chapters: compaction, CDI agents, mock API and more](https://www.youtube.com/watch?v=Gh8VYlNv7x4)
-- [Concurrent tools in streaming: my Quarkus LangChain4j 2.0 PR](https://www.youtube.com/watch?v=5lpNUtccVnc)
 
 <details>
-<summary>📂 <b>View all videos (14 more)</b></summary>
+<summary>📂 <b>View all videos (15 more)</b></summary>
 
+- [Concurrent tools in streaming: my Quarkus LangChain4j 2.0 PR](https://www.youtube.com/watch?v=5lpNUtccVnc)
 - [Merry Christmas: Jesus Christ is born](https://www.youtube.com/watch?v=fHjIFaCt_v4)
 - [Qlawkus 0.11.2: a self-hosted AI agent that is easier to watch, trust and run](https://www.youtube.com/watch?v=JLCa9VZRksk)
 - [Test Quarkus AI services with no API key: the Mock Model API](https://www.youtube.com/watch?v=h2PQZHpoapM)
