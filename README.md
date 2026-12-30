@@ -19,6 +19,7 @@ I help Java developers learn the Quarkus Way: build-time wiring, fast startup an
 | Project | Role |
 | --- | --- |
 | [Quarkus LangChain4j](https://github.com/quarkiverse/quarkus-langchain4j) | Triage maintainer, all-time [#6 by lines of code and #9 by commits](https://github.com/quarkiverse/quarkus-langchain4j/graphs/contributors), [62 PRs merged](https://github.com/quarkiverse/quarkus-langchain4j/pulls?q=is%3Apr+author%3Aomatheusmesmo+is%3Amerged) |
+| [Floci](https://github.com/floci-io) | Maintainer of the free local cloud emulators built on Quarkus. I look after [AWS](https://github.com/floci-io/floci), [Azure](https://github.com/floci-io/floci-az) and [Oracle Cloud](https://github.com/floci-io/floci-oci). On AWS, [#12 all-time contributor](https://github.com/floci-io/floci/graphs/contributors) by commits and [186 PRs merged](https://github.com/floci-io/floci/pulls?q=is%3Apr+author%3Aomatheusmesmo+is%3Amerged) |
 | [Quarkus Vault](https://github.com/quarkiverse/quarkus-vault) | Maintainer (Quarkiverse) |
 | [Quarkus Bucket4j](https://github.com/quarkiverse/quarkus-bucket4j) | Maintainer (Quarkiverse) |
 | [Quarkus Discord4J](https://github.com/quarkiverse/quarkus-discord4j) | Maintainer (Quarkiverse) |
@@ -29,7 +30,6 @@ I help Java developers learn the Quarkus Way: build-time wiring, fast startup an
 ## ❯ contribute
 
 - [**Quarkus**](https://github.com/quarkusio/quarkus/pulls?q=is%3Apr+author%3Aomatheusmesmo+is%3Amerged): core and docs, 17 PRs merged
-- [**Floci**](https://github.com/floci-io/floci/pulls?q=is%3Apr+author%3Aomatheusmesmo+is%3Amerged): the free local AWS emulator built on Quarkus, [#13 all-time contributor](https://github.com/floci-io/floci/graphs/contributors) by commits, 128 PRs merged
 - Also: [LangChain4j](https://github.com/langchain4j/langchain4j/pulls?q=is%3Apr+author%3Aomatheusmesmo), [Quarkus Roq](https://github.com/quarkiverse/quarkus-roq/pulls?q=is%3Apr+author%3Aomatheusmesmo), [Qute Web](https://github.com/quarkiverse/quarkus-qute-web/pulls?q=is%3Apr+author%3Aomatheusmesmo), [OpenAPI Generator](https://github.com/quarkiverse/quarkus-openapi-generator/pulls?q=is%3Apr+author%3Aomatheusmesmo), [Jakarta Servlet](https://github.com/jakartaee/servlet/pulls?q=is%3Apr+author%3Aomatheusmesmo)
 
 ## ❯ build
