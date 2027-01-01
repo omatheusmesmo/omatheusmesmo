@@ -120,15 +120,17 @@ I help Java developers learn the Quarkus Way: build-time wiring, fast startup an
 
 <!-- YOUTUBE-VIDEO-LIST:START -->
 
+- [Quarkus interceptors work on this.method() calls](https://www.youtube.com/watch?v=cYqbpgC9TxU)
+- [Thank an open source maintainer before the year ends](https://www.youtube.com/watch?v=hBQtdM0GgHU)
 - [Only 1% of Java services run Quarkus. Look what they do](https://www.youtube.com/watch?v=_UDfQIxnno8)
 - [This injection error can't reach production in Quarkus](https://www.youtube.com/watch?v=ibaaDTizc8o)
 - [My Quarkus app is a city, and a 500 sets it on fire](https://www.youtube.com/watch?v=_6iDY8i6N1w)
-- [My AI agent spent 450,000 tokens a day doing nothing](https://www.youtube.com/watch?v=96nW2WNtTZ8)
-- [Why your Quarkus constructor runs twice](https://www.youtube.com/watch?v=e_N67hUW2ho)
 
 <details>
-<summary>📂 <b>View all videos (18 more)</b></summary>
+<summary>📂 <b>View all videos (20 more)</b></summary>
 
+- [My AI agent spent 450,000 tokens a day doing nothing](https://www.youtube.com/watch?v=96nW2WNtTZ8)
+- [Why your Quarkus constructor runs twice](https://www.youtube.com/watch?v=e_N67hUW2ho)
 - [One Java app, nine desktop libraries: which window opens first?](https://www.youtube.com/watch?v=phlMHWyOwTo)
 - [Your agent ran the Maven build. You had left. | mvn-ding 0.2.0](https://www.youtube.com/watch?v=bssa0v6e9gE)
 - [Quarkus LangChain4j 2.0 in six chapters: compaction, CDI agents, mock API and more](https://www.youtube.com/watch?v=Gh8VYlNv7x4)
